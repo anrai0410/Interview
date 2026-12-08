@@ -49,7 +49,26 @@ Ques Find the employee details whose salary is greater than 35000 and less than 
 Ans select * from employee where salary > 35000 and salary < 60000;
 Ques Find the employee details whose salary is greater than 35000 and less than 60000       inclusive
 Ans select * from employee where salary >= 35000 and salary <= 60000;
-
+Ques Add a column in employee table 
+Ans alter table employee add column gender boolean;
+Ques insert data in new column 
+Ans update employee set gender =1 where id in (102,103,105,108,111);
+Ques Increase/Decrease employee salary 500;
+Ans update employee set salary = salary+500;
+    update employee set salary = salary-500;
+Ques Increase employee salary 500 whose id is 12
+Ans  update employee set salary = salary+500 where id=12;
+Ques Increase employee salary 500 whose id is even number
+Ans  update employee set salary=salary+500 where id%2=0; or id%2<1;
+Ques Increase employee salary 500 whose id is even number
+Ans  update employee set salary=salary+500 where id%2=1; or id%2<0;
+Ques drop a column branch in which existed in table employee
+Ans alter table employee drop branch; or alter table employee drop column branch;
+Ques fetch employee details whose id is 12, 13, 14, 15 
+Ans select *from employee where id in (12, 13,14,15);
+Ques fetch employee details whose id is 12,16,19,21
+Ans  select *from employee where id in (12,16,19,21)
+                                   
 
 
   
